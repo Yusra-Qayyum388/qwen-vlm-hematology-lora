@@ -1,0 +1,16 @@
+torch>=2.2
+transformers>=4.46
+accelerate>=0.34
+peft>=0.13
+bitsandbytes>=0.44
+datasets>=2.20
+evaluate>=0.4.3
+rouge_score
+bert_score
+sacrebleu
+pandas
+pillow
+sentencepiece
+qwen-vl-utils
+huggingface_hub
+
